@@ -90,6 +90,8 @@ class ProductSearchWidgetDependencyProvider extends AbstractBundleDependencyProv
     }
 
     /**
+     * @api
+     *
      * @return array<\SprykerShop\Yves\ProductSearchWidgetExtension\Dependency\Plugin\ProductQuickAddFormExpanderPluginInterface>
      */
     protected function getProductQuickAddFormExpanderPlugins(): array
