@@ -25,7 +25,8 @@
         "spryker-shop/shop-application": "Use this module when using plugins that need ShopApplication dependencies.",
         "spryker/router": "If you want to use RouteProviderPlugins to be added to the Route Module.",
         "spryker/silex": "Use this module when using plugins that need Silex dependencies.",
-        "spryker-shop/traceable-event-widget": "If you want the products to carry their tracking details (ProductTrackingDetailsWidget) for the traceable events."
+        "spryker-shop/traceable-event-widget": "If you want the products to carry their tracking details (ProductTrackingDetailsWidget) for the traceable events.",
+        "spryker-feature/product-experience-management": "If you want to show the customer item number in the quick order search list (customer-item-number-product-search-item molecule)."
     },
     "autoload": {
         "psr-4": {

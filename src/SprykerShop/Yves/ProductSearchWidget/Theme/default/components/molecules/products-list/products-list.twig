@@ -22,6 +22,11 @@
                     {% endblock %}
                 {% endwidget %}
                 {{ product.name }} ({{ product.sku }})
+                {% include molecule('customer-item-number-product-search-item', 'ProductExperienceManagement') ignore missing with {
+                    data: {
+                        customerItemNumber: product.customerItemNumber | default(null),
+                    },
+                } only %}
                 {% if product.price is defined and product.price is not null %}
                     <span class="{{ config.name }}__price text-muted float-right">{{ product.price | money }}</span>
                 {% endif %}
